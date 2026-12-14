@@ -1,0 +1,48 @@
+<image>
+        <packages type="image" patternType="plusRecommended" profiles="KDE-Desktop-Live">
+                <archive name="mildos-root.tar.gz"/>
+                <archive name="mildos-root.tar.gz"/>
+                <archive name="mildos-root.tar.gz"/>
+                <!-- Keep RPM Fusion enabled on the installed system so Steam/VLC/Discord get updates -->
+                <package name="rpmfusion-free-release"/>
+                <package name="rpmfusion-nonfree-release"/>
+
+                <!-- Russian language support -->
+                <package name="langpacks-ru"/>
+                <package name="glibc-langpack-ru"/>
+                <package name="libreoffice-langpack-ru"/>
+
+                <!-- Office -->
+                <package name="libreoffice-writer"/>
+                <package name="libreoffice-calc"/>
+                <package name="libreoffice-impress"/>
+
+                <!-- Multimedia and graphics -->
+                <package name="vlc"/>
+                <package name="gimp"/>
+                <package name="audacity"/>
+                <package name="obs-studio"/>
+
+                <!-- Gaming -->
+                <package name="steam"/>
+                <package name="mangohud"/>
+
+                <!-- Communication -->
+                <package name="discord"/>
+
+                <!-- System tools -->
+                <package name="flatpak"/>
+                <package name="plasma-discover-flatpak"/>
+                <package name="fastfetch"/>
+                <package name="btop"/>
+                <package name="htop"/>
+                <package name="git"/>
+                <package name="wget"/>
+                <package name="gparted"/>
+                <package name="timeshift"/>
+
+                <!-- Archives -->
+                <package name="7zip"/>
+                <package name="unrar"/>
+        </packages>
+</image>
